@@ -59,4 +59,14 @@ src/
 ├── file_tree.rs  # explorer folder
 ├── i18n.rs       # pilihan bahasa (Indonesia/English)
 └── terminal.rs   # terminal bawaan
+scripts/
+└── third_party_notices.py  # membuat THIRD-PARTY-NOTICES.txt
 ```
+
+## Lisensi
+
+Lightstorm dirilis di bawah lisensi ganda **MIT OR Apache-2.0**: Anda boleh memilih salah satu. Lihat [LICENSE-MIT](LICENSE-MIT) dan [LICENSE-APACHE](LICENSE-APACHE).
+
+Kecuali dinyatakan lain, setiap kontribusi yang Anda kirimkan untuk dimasukkan ke proyek ini, sebagaimana didefinisikan dalam lisensi Apache-2.0, dilisensikan ganda seperti di atas tanpa syarat atau ketentuan tambahan.
+
+Lisensi pustaka dan font pihak ketiga yang ikut di dalam exe tercantum di [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). Perbarui file ini setiap kali dependensi berubah dengan `python scripts/third_party_notices.py`.

@@ -3,6 +3,9 @@ name = "lightstorm"
 version = "0.1.0"
 edition = "2024"
 description = "Lightstorm - code editor desktop yang sederhana dan ringan"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/sandy-setiawan/lightstorm"
+readme = "README.md"
 
 [dependencies]
 # glow (OpenGL) dipakai sebagai renderer karena jauh lebih ringan dibanding wgpu
