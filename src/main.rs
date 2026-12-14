@@ -20,7 +20,11 @@ fn main() -> eframe::Result<()> {
             .with_title("Lightstorm")
             .with_inner_size([1200.0, 780.0])
             .with_min_inner_size([600.0, 400.0])
-            .with_drag_and_drop(true),
+            .with_drag_and_drop(true)
+            .with_icon(
+                eframe::icon_data::from_png_bytes(include_bytes!("../assets/icon.png"))
+                    .expect("assets/icon.png tidak valid"),
+            ),
         ..Default::default()
     };
 
